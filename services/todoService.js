@@ -2,7 +2,7 @@ const Todo = require('../models/todoModel');
 
 // Get all todos
 const getAllTodos = async () => {
-  return await Todo.find().sort({ createdAt: 1 });
+  return await Todo.find().sort({ createdAt: -1 });
 };
 
 // Get a single todo by ID
